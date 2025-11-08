@@ -1,6 +1,6 @@
 # News-Sentiment by Sector
 
-This project analyzes which sectors are most predictable by recent headlines using sentiment analysis and machine learning.
+This paper explores the predictability of U.S stock sectors using an AI-driven sentiment analysis model. This is a logistic regression model that analyzes news headlines and predicts stock fluctuations. Using approximately 11,000 GDELT news headlines from 2017 to 2025, the model generates trading signals, which are then backtested by sector. The results of the model show the Sharpe ratios, a reliable measure of an investment's return relative to its risk, for each sector. The model has both an unbalanced and a balanced mode: the unbalanced mode predicts each sector based on its frequency in the news, whilst the balanced mode predicts each sector with an equal number of trades per sector. Our results show that the technology and financial sectors appear to be consistent and highly correlated (Sharpe ratios 0.6 to 1.1) with news headlines. Conversely, the healthcare and real estate sectors have negative Sharpe ratios, indicating poor tradability based on news headlines. In summary, AI-driven news sentiment analysis may be dependent on sectors and their frequency in news headlines.
 
 ## Setup
 
